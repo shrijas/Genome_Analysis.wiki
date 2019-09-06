@@ -18,7 +18,8 @@
 
     3.8 [Differential Expression](https://github.com/shrijas/Genome_Analysis/wiki/5.-Analysis-and-Methods#differential-analysis)
 
-4. [Results and Discussion]
+4. Results and Discussion
+
    4.1 [Reads and Preprocessing](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#reads-and-preprocessing)
 
    4.2 [Assembly Evaluation](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#assembly-evaluation)
