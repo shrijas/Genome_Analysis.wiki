@@ -24,8 +24,8 @@
 
    4.2 [Assembly Evaluation](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#assembly-evaluation)
 
-  4.3 [Genome Annotation](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#genome-annotation)
+   4.3 [Genome Annotation](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#genome-annotation)
 
-  4.4 [Differential Expression](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#differential-expression)
+   4.4 [Differential Expression](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#differential-expression)
 
 5. [Daily Work Log](https://github.com/shrijas/Genome_Analysis/wiki/Daily-work-log)
