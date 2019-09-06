@@ -28,4 +28,6 @@
 
    4.4 [Differential Expression](https://github.com/shrijas/Genome_Analysis/wiki/6.-Results-and-Discussion#differential-expression)
 
-5. [Daily Work Log](https://github.com/shrijas/Genome_Analysis/wiki/Daily-work-log)
+5. [Project plan](https://github.com/shrijas/Genome_Analysis/wiki/Project-Plan)
+
+6. [Daily Work Log](https://github.com/shrijas/Genome_Analysis/wiki/Daily-work-log)
